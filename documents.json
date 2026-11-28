@@ -70,19 +70,183 @@
     ]
   },
   "subjects": [
-    { "code": "01911", "first_paper": "Bangla — 1", "code_2": "01921", "second_paper": "Bangla — 2" },
-    { "code": "01912", "first_paper": "English — 1", "code_2": "01922", "second_paper": "English — 2" },
-    { "code": "01913", "first_paper": "Mathematics — 1", "code_2": "01923", "second_paper": "Mathematics — 2" },
-    { "code": "01914", "first_paper": "Bangladesh and Global Studies — 1", "code_2": "01924", "second_paper": "Bangladesh and Global Studies — 2" },
-    { "code": "01915", "first_paper": "Physics — 1", "code_2": "01925", "second_paper": "Physics — 2" },
-    { "code": "01916", "first_paper": "Chemistry — 1", "code_2": "01926", "second_paper": "Chemistry — 2" },
-    { "code": "01917", "first_paper": "Computer Application — 1", "code_2": "01927", "second_paper": "Computer Application — 2" },
-    { "code": "01918", "first_paper": "Engineering Drawing", "code_2": "01928", "second_paper": "Entrepreneurship" },
-    { "code": "01919", "first_paper": "Physical Education and Health — 1", "code_2": "01929", "second_paper": "Physical Education and Health — 2" },
-    { "code": "01211", "first_paper": "Religion and Moral Education — 1", "code_2": "01221", "second_paper": "Religion and Moral Education — 2" },
-    { "code": "06113", "first_paper": "Agro Based Food 1 — 1st paper", "code_2": "06123", "second_paper": "Agro Based Food 1 — 2nd paper" },
-    { "code": "06114", "first_paper": "Agro Based Food 2 — 1st paper", "code_2": "06124", "second_paper": "Agro Based Food 2 — 2nd paper" },
-    { "code": "06181", "first_paper": "Industrial Training — 1", "code_2": "06182", "second_paper": "Industrial Training — 2" },
-    { "code": "01314", "first_paper": "Agriculture Studies — 1 (optional)", "code_2": "01324", "second_paper": "Agriculture Studies — 2 (optional)" }
-  ]
+    {
+      "code": "01911",
+      "first_paper": "Bangla — 1",
+      "code_2": "01921",
+      "second_paper": "Bangla — 2"
+    },
+    {
+      "code": "01912",
+      "first_paper": "English — 1",
+      "code_2": "01922",
+      "second_paper": "English — 2"
+    },
+    {
+      "code": "01913",
+      "first_paper": "Mathematics — 1",
+      "code_2": "01923",
+      "second_paper": "Mathematics — 2"
+    },
+    {
+      "code": "01914",
+      "first_paper": "Bangladesh and Global Studies — 1",
+      "code_2": "01924",
+      "second_paper": "Bangladesh and Global Studies — 2"
+    },
+    {
+      "code": "01915",
+      "first_paper": "Physics — 1",
+      "code_2": "01925",
+      "second_paper": "Physics — 2"
+    },
+    {
+      "code": "01916",
+      "first_paper": "Chemistry — 1",
+      "code_2": "01926",
+      "second_paper": "Chemistry — 2"
+    },
+    {
+      "code": "01917",
+      "first_paper": "Computer Application — 1",
+      "code_2": "01927",
+      "second_paper": "Computer Application — 2"
+    },
+    {
+      "code": "01918",
+      "first_paper": "Engineering Drawing",
+      "code_2": "01928",
+      "second_paper": "Entrepreneurship"
+    },
+    {
+      "code": "01919",
+      "first_paper": "Physical Education and Health — 1",
+      "code_2": "01929",
+      "second_paper": "Physical Education and Health — 2"
+    },
+    {
+      "code": "01211",
+      "first_paper": "Religion and Moral Education — 1",
+      "code_2": "01221",
+      "second_paper": "Religion and Moral Education — 2"
+    },
+    {
+      "code": "06113",
+      "first_paper": "Agro Based Food 1 — 1st paper",
+      "code_2": "06123",
+      "second_paper": "Agro Based Food 1 — 2nd paper"
+    },
+    {
+      "code": "06114",
+      "first_paper": "Agro Based Food 2 — 1st paper",
+      "code_2": "06124",
+      "second_paper": "Agro Based Food 2 — 2nd paper"
+    },
+    {
+      "code": "06181",
+      "first_paper": "Industrial Training — 1",
+      "code_2": "06182",
+      "second_paper": "Industrial Training — 2"
+    },
+    {
+      "code": "01314",
+      "first_paper": "Agriculture Studies — 1 (optional)",
+      "code_2": "01324",
+      "second_paper": "Agriculture Studies — 2 (optional)"
+    }
+  ],
+  "hsc_result": {
+    "exam": "HSC (Business Management and Technology) Examination, 2026",
+    "class": "XI",
+    "board": "Bangladesh Technical Education Board, Dhaka",
+    "trade": "Computerized Accounting System",
+    "trade_code": "31",
+    "roll_no": "409376",
+    "registration_no": "4400688029",
+    "session": "2025-2026",
+    "student_type": "Regular",
+    "institute_code": "18043",
+    "institute_name": "Dhaperhat Technical And Business Management College, Sadullapur, Gaibandha",
+    "result": "PASSED",
+    "gpa": "3.75",
+    "gpa_with_optional": "3.75",
+    "generated": "2026-11-28",
+    "subjects": [
+      {
+        "code": "21811",
+        "name": "Bangla-I",
+        "grade": "A-",
+        "point": "3.50"
+      },
+      {
+        "code": "21812",
+        "name": "English-I",
+        "grade": "A-",
+        "point": "3.50"
+      },
+      {
+        "code": "21813",
+        "name": "Computer Office Application-I",
+        "grade": "A",
+        "point": "4.00"
+      },
+      {
+        "code": "21814",
+        "name": "Business Mathematics and Statistics",
+        "grade": "A-",
+        "point": "3.50"
+      },
+      {
+        "code": "21815",
+        "name": "Principles and Practices of Accounting-I",
+        "grade": "A",
+        "point": "4.00"
+      },
+      {
+        "code": "21816",
+        "name": "Economics and Commercial Geography",
+        "grade": "B",
+        "point": "3.00"
+      },
+      {
+        "code": "21817",
+        "name": "Business Organization and Management-I",
+        "grade": "B",
+        "point": "3.00"
+      },
+      {
+        "code": "21818",
+        "name": "Principles and Practices of Marketing-I",
+        "grade": "B",
+        "point": "3.00"
+      },
+      {
+        "code": "23118",
+        "name": "Computerized Accounting System-I",
+        "grade": "A+",
+        "point": "5.00"
+      },
+      {
+        "code": "23181",
+        "name": "Industrial Training",
+        "grade": "A+",
+        "point": "5.00"
+      }
+    ],
+    "optional_subject": {
+      "code": "23318",
+      "name": "Digital Technology in Business-I",
+      "grade": "F",
+      "point": "0.00",
+      "note": "Printed and graded by the board but not counted in the GPA."
+    }
+  },
+  "ssc_result": {
+    "exam": "Secondary School Certificate (Vocational) Examination, 2025",
+    "roll_no": "552090",
+    "registration_no": "2701474477",
+    "gpa": "4.57",
+    "gpa_without_optional": "4.36",
+    "published": "2025-07-10"
+  }
 }

@@ -499,8 +499,156 @@ a.clink:hover{ border-color:var(--ink); transform:translateY(-3px) }
   *{ animation:none !important; transition:none !important }
 }
 
+/* ---------- grade sheets & result bands ---------- */
+
+/* Section rows inside the record table: "HSC 2026", then "SSC 2025". They are
+   headings, not data, so they take the accent and no value column. */
+tr.rowgroup th{
+  display:table-cell; width:auto;
+  padding:.62rem 1.25rem;
+  background:color-mix(in srgb, var(--accent) 7%, var(--paper-2));
+  border-top:1px solid var(--rule); border-bottom:1px solid var(--rule-soft);
+  font-family:var(--mono); font-size:.63rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--accent);
+}
+tbody tr.rowgroup:first-child th{ border-top:0 }
+
+.grades-table{ margin-top:2rem }
+.grades-table table{ min-width:520px }
+.grades-table th{ width:auto }
+.grades-table thead th{
+  padding:.8rem 1.25rem;
+  background:var(--paper-2); border-bottom:1px solid var(--rule);
+  font-size:.63rem; letter-spacing:.14em; color:var(--muted);
+}
+.grades-table td{
+  display:table-cell;
+  font-family:var(--mono); font-size:.78rem; letter-spacing:.02em;
+  border-left:1px solid var(--rule-soft);
+}
+.grades-table th{ display:table-cell }
+.grades-table td.sub{ font-family:var(--sans); font-size:.86rem; letter-spacing:0 }
+.grades-table td.g, .grades-table th.g{ width:92px }
+.grades-table td.n, .grades-table th.n{ width:88px }
+.grades-table .c{ text-align:center }
+.grades-table td.g{ font-weight:500; color:var(--accent) }
+.grades-table td.g.fail{ color:#a42b32 }
+.grades-table tfoot th, .grades-table tfoot td{
+  padding:.78rem 1.25rem;
+  border-top:1px solid var(--rule);
+  background:var(--paper-2);
+  font-family:var(--mono); font-size:.68rem; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--muted);
+}
+.grades-table tfoot td{ color:var(--ink); font-size:.82rem; text-transform:none; letter-spacing:.02em }
+.grades-table tfoot tr.gpa td.n b{ font-size:1.05rem; color:var(--accent) }
+.grades-table tfoot tr + tr th, .grades-table tfoot tr + tr td{ border-top:1px solid var(--rule-soft) }
+.grades-table.optional{ margin-top:1.2rem }
+
+/* Three figures at a glance, under the grade sheet on the main page. */
+.result-band{
+  display:grid; grid-template-columns:repeat(3, minmax(0,1fr));
+  gap:1px; margin-top:1.1rem;
+  background:var(--rule);
+  border:1px solid var(--rule); border-radius:3px; overflow:hidden;
+}
+.result-band > div{
+  background:var(--card); padding:1rem 1.15rem;
+  display:flex; flex-direction:column; gap:.25rem;
+}
+.result-band span{
+  font-family:var(--mono); font-size:.6rem; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--muted); line-height:1.4;
+}
+.result-band b{
+  font-family:var(--serif); font-weight:400; font-size:1.5rem;
+  color:var(--ink); letter-spacing:-.01em;
+}
+
+/* ---------- transcript page ---------- */
+.transcript-section{ padding-top:clamp(2.5rem,5vw,4rem) }
+.transcript-head{
+  background:var(--card);
+  border:1px solid var(--rule); border-radius:3px;
+  padding:clamp(1.8rem,4vw,3rem) 1.5rem;
+  text-align:center;
+}
+.th-board{
+  margin:0; font-family:var(--mono); font-size:.66rem;
+  letter-spacing:.18em; text-transform:uppercase; color:var(--accent);
+}
+.th-title{
+  font-family:var(--serif); font-weight:300;
+  font-size:clamp(2rem,5.2vw,3.2rem);
+  letter-spacing:-.03em; line-height:1.05;
+  margin:.7rem 0 .5rem;
+}
+.th-exam{
+  margin:0; font-size:clamp(.95rem,2.2vw,1.1rem); font-weight:500;
+  color:var(--ink-soft); max-width:48ch; margin-inline:auto;
+}
+.th-class{
+  margin:.45rem 0 0; font-family:var(--mono); font-size:.68rem;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--muted);
+}
+.th-verdict{ display:flex; gap:.5rem; justify-content:center; flex-wrap:wrap; margin:1.4rem 0 0 }
+.pill{
+  font-family:var(--mono); font-size:.68rem; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--muted);
+  border:1px solid var(--rule); border-radius:2px;
+  padding:.36rem .7rem; background:var(--paper);
+}
+.pill.pass{ color:var(--accent); border-color:color-mix(in srgb, var(--accent) 32%, transparent) }
+
+.id-table{ margin-top:1.6rem }
+
+.scale{ margin-top:2.6rem }
+.scale-title{
+  font-family:var(--mono); font-size:.66rem; font-weight:500;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--muted);
+  margin:0 0 .9rem;
+}
+.scale-list{
+  list-style:none; margin:0; padding:0;
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(112px,1fr));
+  gap:1px; background:var(--rule);
+  border:1px solid var(--rule); border-radius:3px; overflow:hidden;
+}
+.scale-list li{
+  background:var(--card); padding:.85rem 1rem;
+  display:flex; flex-direction:column; gap:.1rem;
+}
+.scale-list span{
+  font-family:var(--mono); font-size:.86rem; font-weight:500; color:var(--accent);
+}
+.scale-list b{
+  font-family:var(--mono); font-size:.66rem; font-weight:400;
+  letter-spacing:.04em; color:var(--muted);
+}
+.scale-list i{
+  font-family:var(--mono); font-style:normal; font-size:.78rem; color:var(--ink);
+}
+.no-print .btn{ cursor:pointer }
+button.btn{ font-family:inherit }
+
+@media (max-width: 640px){
+  .result-band{ grid-template-columns:1fr }
+  .grades-table table{ min-width:0 }
+  .grades-table th, .grades-table td{ padding:.62rem .8rem }
+  .grades-table td.g, .grades-table th.g{ width:auto }
+  .grades-table td.n, .grades-table th.n{ width:auto }
+}
+
+/* ---------- print ---------- */
 @media print{
   .top, .foot, .actions, .burger{ display:none }
   body{ background:#fff }
   .card, .factcard, .tablewrap{ box-shadow:none }
+  .transcript-head{ border:1px solid var(--rule) }
+  .grades-table tbody tr{ break-inside:avoid }
+  .grades-table tfoot tr{ break-before:avoid }
+  .scale-list{ grid-template-columns:repeat(4, 1fr) }
+  .no-print{ display:none !important }
+  a[href]::after{ content:none !important }
 }
+

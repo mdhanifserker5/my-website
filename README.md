@@ -1,19 +1,23 @@
 # my-website
 
-Personal site of **Md. Shomon Mia** — SSC (Vocational) student from Gobindopur, Sadullapur,
-Gaibandha, Bangladesh. Trade: Agro Based Food (61). Published with GitHub Pages.
+Personal site of **Md. Shomon Mia** — technical student from Gobindopur, Sadullapur,
+Gaibandha, Bangladesh. SSC (Vocational) 2025, trade Agro Based Food (61); now Class XI in
+Computerized Accounting System (31) and has sat the HSC (Business Management and Technology)
+Examination, 2026 at GPA 3.75. Published with GitHub Pages.
 
 - Live site: https://mdhanifserker5.github.io/my-website/
+- HSC 2026 transcript page: https://mdhanifserker5.github.io/my-website/result.html
 - Structured record: [`documents.json`](documents.json)
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `index.html` | Single-page profile — About, Education, Family, Record, Documents, Contact |
-| `style.css` | All styling (paper/ink palette, responsive, print styles) |
+| `index.html` | Single-page profile — About, Education, Result, Record, Documents, Contact |
+| `result.html` | Full HSC 2026 transcript: candidate block, grade sheet with points, grading scale, print button |
+| `style.css` | All styling (paper/ink palette, responsive, grade sheets, print styles) |
 | `script.js` | Age chip, scroll reveal, active nav link, mobile menu |
-| `documents.json` | Machine-readable transcript of the BTEB registration card and admit card |
+| `documents.json` | Machine-readable record — HSC 2026 result, SSC 2025 result, BTEB cards, subject codes |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is |
 
 ## Personal details
@@ -34,6 +38,33 @@ Gaibandha, Bangladesh. Trade: Agro Based Food (61). Published with GitHub Pages.
 | Blood group | AB+ |
 
 ## Education
+
+**HSC (Business Management and Technology), Class XI, 2026** — Bangladesh Technical Education Board, Dhaka
+
+| Field | Value |
+|---|---|
+| Trade | Computerized Accounting System — 31 |
+| Roll no. | 409376 |
+| Registration no. | 4400688029 |
+| Session | 2025-2026 |
+| Examination type | Regular |
+| Result | Passed |
+| GPA | 3.75 (with optional subject: 3.75) |
+| Institute | Dhaperhat Technical and Business Management College — 18043 |
+| Subjects | 10, plus optional 23318 Digital Technology in Business-I (F) |
+
+| Code | Subject | Grade | Point |
+|---|---|---|---|
+| 21811 | Bangla-I | A- | 3.50 |
+| 21812 | English-I | A- | 3.50 |
+| 21813 | Computer Office Application-I | A | 4.00 |
+| 21814 | Business Mathematics and Statistics | A- | 3.50 |
+| 21815 | Principles and Practices of Accounting-I | A | 4.00 |
+| 21816 | Economics and Commercial Geography | B | 3.00 |
+| 21817 | Business Organization and Management-I | B | 3.00 |
+| 21818 | Principles and Practices of Marketing-I | B | 3.00 |
+| 23118 | Computerized Accounting System-I | A+ | 5.00 |
+| 23181 | Industrial Training | A+ | 5.00 |
 
 **Secondary School Certificate (Vocational)** — Bangladesh Technical Education Board, Dhaka
 
