@@ -1,0 +1,72 @@
+{
+  "generated_from": "BTEB registration card + admit card photographs (personal album, not published)",
+  "student": {
+    "name": "MD. SHOMON MIA",
+    "name_bn": "মোঃ শোমন মিয়া",
+    "father": "MD. CHAN MIA",
+    "mother": "MST. NURJAHAN BEGUM",
+    "date_of_birth": "2009-03-20",
+    "sex": "Male",
+    "district": "Gaibandha",
+    "upazila": "Sadullapur",
+    "post_office": "Dhaperhat"
+  },
+  "board": {
+    "name": "Bangladesh Technical Education Board, Dhaka",
+    "name_bn": "বাংলাদেশ কারিগরি শিক্ষা বোর্ড ঢাকা",
+    "abbreviation": "BTEB"
+  },
+  "programme": {
+    "exam": "Secondary School Certificate (Vocational)",
+    "curriculum_code": "27",
+    "trade": "Agro Based Food",
+    "trade_code": "61",
+    "shift": "1st Shift",
+    "session": "2023"
+  },
+  "institute": {
+    "code": "18043",
+    "name": "Dhaperhat Technical And Business Management College",
+    "address": "Sadullapur, Gaibandha"
+  },
+  "registration_card": {
+    "serial_no": "2023552090",
+    "registration_no": "2701474477",
+    "date_of_issue": "2023-10-18",
+    "valid_till": "2026",
+    "note": "Institute code, registration number and session must be quoted in all board correspondence."
+  },
+  "admit_card": {
+    "serial_no": "69404202318043",
+    "print_date": "2023-10-24",
+    "exam_name": "SSC (Vocational) Examination Class Nine — 2023",
+    "roll_no": "552090",
+    "type": "Regular",
+    "reg_no": "2701474477",
+    "session": "2023",
+    "center_code": "18043",
+    "center_name": "Dhaperhat Technical And Business Management College, Sadullapur, Gaibandha",
+    "directions": [
+      "Carry the Registration Card together with the Admit Card into the examination hall.",
+      "Sign the attendance sheet for every subject, otherwise the candidate is treated as absent in that subject.",
+      "It is the candidate's responsibility to stay informed about the examination schedule.",
+      "The candidate must abide by the rules printed overleaf."
+    ]
+  },
+  "subjects": [
+    { "code": "01911", "first_paper": "Bangla — 1", "code_2": "01921", "second_paper": "Bangla — 2" },
+    { "code": "01912", "first_paper": "English — 1", "code_2": "01922", "second_paper": "English — 2" },
+    { "code": "01913", "first_paper": "Mathematics — 1", "code_2": "01923", "second_paper": "Mathematics — 2" },
+    { "code": "01914", "first_paper": "Bangladesh and Global Studies — 1", "code_2": "01924", "second_paper": "Bangladesh and Global Studies — 2" },
+    { "code": "01915", "first_paper": "Physics — 1", "code_2": "01925", "second_paper": "Physics — 2" },
+    { "code": "01916", "first_paper": "Chemistry — 1", "code_2": "01926", "second_paper": "Chemistry — 2" },
+    { "code": "01917", "first_paper": "Computer Application — 1", "code_2": "01927", "second_paper": "Computer Application — 2" },
+    { "code": "01918", "first_paper": "Engineering Drawing", "code_2": "01928", "second_paper": "Entrepreneurship" },
+    { "code": "01919", "first_paper": "Physical Education and Health — 1", "code_2": "01929", "second_paper": "Physical Education and Health — 2" },
+    { "code": "01211", "first_paper": "Religion and Moral Education — 1", "code_2": "01221", "second_paper": "Religion and Moral Education — 2" },
+    { "code": "06113", "first_paper": "Agro Based Food 1 — 1st paper", "code_2": "06123", "second_paper": "Agro Based Food 1 — 2nd paper" },
+    { "code": "06114", "first_paper": "Agro Based Food 2 — 1st paper", "code_2": "06124", "second_paper": "Agro Based Food 2 — 2nd paper" },
+    { "code": "06181", "first_paper": "Industrial Training — 1", "code_2": "06182", "second_paper": "Industrial Training — 2" },
+    { "code": "01314", "first_paper": "Agriculture Studies — 1 (optional)", "code_2": "01324", "second_paper": "Agriculture Studies — 2 (optional)" }
+  ]
+}

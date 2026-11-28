@@ -339,6 +339,19 @@ th{
 td{ color:var(--ink); font-weight:500; border-left:1px solid var(--rule-soft) }
 tbody tr:hover{ background:color-mix(in srgb, var(--accent) 4%, transparent) }
 
+/* ---------- documents ---------- */
+.table-codes{ margin-top:2.4rem }
+.table-codes table{ min-width:640px }
+.table-codes th{ width:auto }
+.table-codes thead th{ padding:.85rem 1.25rem; font-size:.66rem; letter-spacing:.14em }
+.table-codes td{
+  font-family:var(--mono); font-size:.78rem; letter-spacing:.02em;
+  border-left:1px solid var(--rule-soft);
+}
+.table-codes td.sub{ font-family:var(--sans); font-size:.85rem; letter-spacing:0 }
+.docnote{ margin-top:1.1rem !important; max-width:64ch; font-size:.82rem }
+.docnote a{ color:var(--accent); text-underline-offset:3px }
+
 /* ---------- contact ---------- */
 .contact .lede{ margin-bottom:2.2rem }
 .contact-grid{
@@ -403,6 +416,11 @@ a.clink:hover{ border-color:var(--ink); transform:translateY(-3px) }
   th{ width:auto; display:block; padding-bottom:.1rem; border-bottom:0 }
   td{ display:block; border-left:0; padding-top:0 }
   tbody tr{ padding:.5rem 0 }
+  .table-codes th, .table-codes td{ display:table-cell; padding:.65rem .9rem }
+  .table-codes th{ width:auto; border-bottom:0 }
+  .table-codes td{ border-left:1px solid var(--rule-soft) }
+  .table-codes thead th{ font-size:.6rem }
+  .table-codes td.sub{ font-size:.78rem }
 }
 
 @media (max-width: 480px){
