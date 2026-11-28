@@ -62,6 +62,31 @@
     targets.forEach(function (t) { spy.observe(t.el); });
   }
 
+  /* ---- document lightbox ---- */
+  var lb = document.getElementById('lightbox');
+  if (lb && typeof lb.showModal === 'function') {
+    var lbImg = document.getElementById('lbImg');
+    var lbCap = document.getElementById('lbCap');
+    var shots = Array.prototype.slice.call(document.querySelectorAll('.doc-shot'));
+    shots.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var full = btn.getAttribute('data-full');
+        var label = btn.getAttribute('data-label') || '';
+        if (!full) return;
+        lbImg.src = full;
+        lbImg.alt = label;
+        if (lbCap) lbCap.textContent = label;
+        lb.showModal();
+      });
+    });
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) lb.close();
+    });
+    var lbClose = lb.querySelector('.lb-close');
+    if (lbClose) lbClose.addEventListener('click', function () { lb.close(); });
+    lb.addEventListener('close', function () { lbImg.removeAttribute('src'); });
+  }
+
   /* ---- scroll reveal ---- */
   var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

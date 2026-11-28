@@ -1,5 +1,21 @@
 {
-  "generated_from": "BTEB registration card + admit card photographs (personal album, not published)",
+  "generated_from": "BTEB registration card + admit card photographs (published at assets/cards/)",
+  "images": [
+    {
+      "file": "assets/cards/admit-card.jpg",
+      "document": "admit_card",
+      "width": 1240,
+      "height": 1754,
+      "alt": "BTEB SSC (Vocational) 2023 admit card of Md. Shomon Mia, roll 552090, trade 61 Agro Based Food."
+    },
+    {
+      "file": "assets/cards/registration-card.jpg",
+      "document": "registration_card",
+      "width": 1240,
+      "height": 1754,
+      "alt": "BTEB registration card of Md. Shomon Mia, registration number 2701474477, session 2023."
+    }
+  ],
   "student": {
     "name": "MD. SHOMON MIA",
     "name_bn": "মোঃ শোমন মিয়া",

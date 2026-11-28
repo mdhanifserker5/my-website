@@ -267,10 +267,43 @@
         </table>
       </div>
 
+      <div class="docs-grid">
+        <figure class="doc-card reveal">
+          <button class="doc-shot" type="button"
+                  data-full="assets/cards/admit-card.jpg"
+                  data-label="Admit Card — Roll 552090">
+            <img src="assets/cards/admit-card.jpg" width="1240" height="1754"
+                 loading="lazy" decoding="async"
+                 alt="BTEB SSC (Vocational) 2023 admit card of Md. Shomon Mia, roll 552090, trade 61 Agro Based Food.">
+            <span class="doc-zoom">View full size</span>
+          </button>
+          <figcaption>
+            <span class="doc-tag">Admit Card</span>
+            <b>Roll 552090</b>
+            <span>BTEB · printed 24 October 2023</span>
+          </figcaption>
+        </figure>
+
+        <figure class="doc-card reveal">
+          <button class="doc-shot" type="button"
+                  data-full="assets/cards/registration-card.jpg"
+                  data-label="Registration Card — Reg. No. 2701474477">
+            <img src="assets/cards/registration-card.jpg" width="1240" height="1754"
+                 loading="lazy" decoding="async"
+                 alt="BTEB registration card of Md. Shomon Mia, registration number 2701474477, session 2023.">
+            <span class="doc-zoom">View full size</span>
+          </button>
+          <figcaption>
+            <span class="doc-tag">Registration Card</span>
+            <b>Reg. No. 2701474477</b>
+            <span>BTEB · issued 18 October 2023</span>
+          </figcaption>
+        </figure>
+      </div>
+
       <p class="muted docnote">
-        Card images, photographs and QR codes are kept private and are not published on this site.
-        The same data is available as structured JSON at
-        <a href="documents.json">documents.json</a>.
+        Both cards are shown exactly as issued; tap a card to open it full size. The same data is
+        available as structured JSON at <a href="documents.json">documents.json</a>.
       </p>
     </div>
   </section>
@@ -308,6 +341,14 @@
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Document viewer">
+  <div class="lb-bar">
+    <span id="lbCap">Document</span>
+    <button class="lb-close" type="button">Close ✕</button>
+  </div>
+  <img id="lbImg" alt="">
+</dialog>
 
 <script src="script.js"></script>
 </body>
